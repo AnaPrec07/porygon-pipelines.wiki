@@ -1,6 +1,5 @@
-**🏁 Overview**
+**🏁 Overview **
 - [Home](Home)
-- [About](About)
 
 **🧭 Getting Started**
 - [Setup Guide](Setup)
