@@ -1,5 +1,3 @@
-# Global Roadmap
-
 This project aims to build internal BI, DE, DS and AI capabilities using a fictitious ecommerce business called `thelook`. This project uses data from `theLook eCommerce` at BigQuery public data. 
 Link: https://console.cloud.google.com/marketplace/product/bigquery-public-data/thelook-ecommerce?project=porygon-pipelines.
 
