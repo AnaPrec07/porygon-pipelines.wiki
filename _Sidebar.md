@@ -12,4 +12,4 @@
 - [The Look E-commerce](GCP-Infrastructure-Diagram)
 
 # Repository Objects
-- [Pipelines](Pipelines)
+- [Pipeline Abstract Class](Pipeline-Abstract-Class)
