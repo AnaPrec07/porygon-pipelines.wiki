@@ -1,6 +1,6 @@
 # Welcome
 - [Home](Home)
-- [Roadmap] (Roadmap)
+- [Global Roadmap] (Global Roadmap)
 
 # Business Strategy
 - [Setup Guide](Setup)
