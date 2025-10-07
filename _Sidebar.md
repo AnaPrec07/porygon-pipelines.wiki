@@ -5,15 +5,8 @@
 - [Roadmap](Roadmap)
     - [Technical Items To Consider](Technical-Items-To-Consider)
 
-# Business Strategy
-- [Setup Guide](Setup)
-  - [Installation](Installation)
-  - [Configuration](Configuration)
+# Project Resources
+- [GCP Infrastructure Diagram](GCP-Infrastructure-Diagram)
 
-**⚙️ Developer Docs**
-- [Architecture](Architecture)
-  - [Data Flow](Data-Flow)
-  - [Airflow DAGs](Airflow-DAGs)
-- [Testing](Testing)
-  - [Unit Tests](Unit-Tests)
-  - [Integration Tests](Integration-Tests)
+# Data Sources
+- [The Look E-commerce](GCP-Infrastructure-Diagram)
