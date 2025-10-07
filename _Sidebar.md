@@ -1,6 +1,7 @@
 # Welcome
 - [Home](Home)
 - [Business Strategy](Business-Strategy)
+    - [Key Business Questions](Key-Business-Questions)
 - [Roadmap](Roadmap)
     - [Technical Items To Consider](Technical-Items-To-Consider)
 
