@@ -2,6 +2,7 @@
 - [Home](Home)
 - [Business Strategy](Business-Strategy)
 - [Roadmap](Roadmap)
+    - [Technical Items To Consider](Technical-Items-To-Consider)
 
 # Business Strategy
 - [Setup Guide](Setup)
