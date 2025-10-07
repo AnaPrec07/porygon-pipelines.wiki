@@ -1,6 +1,6 @@
 # Welcome
 - [Home](Home)
-- [Business Strategy] (Business-Strategy)
+- [Business Strategy](Business-Strategy)
 - [Roadmap](Roadmap)
 
 # Business Strategy
