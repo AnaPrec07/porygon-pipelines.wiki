@@ -1,5 +1,3 @@
-## r_thelook.users
-
 **Description:** Contains customer profile data.  
 **Primary Key:** `id`  
 **Relationships:**  
