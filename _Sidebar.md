@@ -12,17 +12,17 @@
 - [The Look E-commerce](GCP-Infrastructure-Diagram)
 
 # Data Outputs
-- [Raw The Look E-commerce](Raw-The-Look-E-commerce)
-    - [Raw The Look E-commerce Overview](Raw-The-Look-E-commerce-Overview)
-    - [Raw The Look E-commerce ER Diagram](Raw-The-Look-E-commerce-ER-Diagram)
-    - [Raw The Look E-commerce Tables](Raw-The-Look-E-commerce-Tables)
-        - [Raw The Look E-commerce Distribution Centers](Raw-The-Look-E-commerce-Distribution-Centers)
-        - [Raw The Look E-commerce Events](Raw-The-Look-E-commerce-Events)
-        - [Raw The Look E-commerce Inventory Items](Raw-The-Look-E-commerce-Inventory-Items)
-        - [Raw The Look E-commerce Order Items](Raw-The-Look-E-commerce-Order-Items)
-        - [Raw The Look E-commerce Order](Raw-The-Look-E-commerce-Order)
-        - [Raw The Look E-commerce Products](Raw-The-Look-E-commerce-Products)
-        - [Raw The Look E-commerce Users](Raw-The-Look-E-commerce-Users)
+- [r_thelook: Raw The Look E-commerce](r_thelook)
+    - [r_thelook.overview](r_thelook-Overview)
+    - [r_thelook ER Diagram](r_thelook-ER-Diagram)
+    - [r_thelook Tables](r_thelook-Tables)
+        - [r_thelook.distribution_centers](r_thelook-distribution-centers)
+        - [r_thelook.events](r_thelook-events)
+        - [r_thelook.inventory_items](r_thelook-inventory-items)
+        - [r_thelook.order_items](r_thelook-order-items)
+        - [r_thelook.order](r_thelook-order)
+        - [r_thelook.products](r_thelook-products)
+        - [r_thelook.users](r_thelook-users)
 - [Transformed The Look E-commerce](Transformed-The-Look-Ecommerce)
 
 # Repository Objects
