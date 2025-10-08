@@ -1,6 +1,3 @@
-
-## r_thelook.distribution_centers
-
 **Description:** Warehouse and logistics hubs.  
 **Primary Key:** `id`  
 **Relationships:**  
