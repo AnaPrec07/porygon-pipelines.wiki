@@ -1,5 +1,3 @@
-## r_thelook.inventory_items
-
 **Description:** Tracks product inventory across warehouses and lifecycle of stock.  
 **Primary Key:** `id`  
 **Relationships:**  
