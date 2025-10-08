@@ -37,7 +37,7 @@ Below is a listing of the main tables, a description, and example key columns. U
 
 # Entity Relationship Model
 
-![TheLook Ecommerce ER Model](../../images/thelook_ecommerce_er_model.jpeg)
+<img width="939" height="918" alt="image" src="https://github.com/user-attachments/assets/43d1c7e8-174f-4015-bb2a-7b2094f15e58" />
 
 ---
 
