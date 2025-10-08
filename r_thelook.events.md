@@ -1,5 +1,3 @@
-## r_thelook.events
-
 **Description:** User activity events on the website (browsing, cart actions, purchases).  
 **Primary Key:** `event_id`  
 **Relationships:**  
