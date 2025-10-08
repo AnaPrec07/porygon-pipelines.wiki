@@ -19,6 +19,7 @@
         - [Raw The Look E-commerce Distribution Centers](Raw-The-Look-E-commerce-Distribution-Centers)
         - [Raw The Look E-commerce Events](Raw-The-Look-E-commerce-Events)
         - [Raw The Look E-commerce Inventory Items](Raw-The-Look-E-commerce-Inventory-Items)
+        - [Raw The Look E-commerce Order Items](Raw-The-Look-E-commerce-Order-Items)
         - [Raw The Look E-commerce Order](Raw-The-Look-E-commerce-Order)
         - [Raw The Look E-commerce Products](Raw-The-Look-E-commerce-Products)
         - [Raw The Look E-commerce Users](Raw-The-Look-E-commerce-Users)
