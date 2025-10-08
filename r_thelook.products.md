@@ -1,5 +1,3 @@
-## r_thelook.products
-
 **Description:** Product catalog with metadata and pricing.  
 **Primary Key:** `id`  
 **Relationships:**  
