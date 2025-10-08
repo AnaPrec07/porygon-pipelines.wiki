@@ -11,5 +11,9 @@
 # Data Sources
 - [The Look E-commerce](GCP-Infrastructure-Diagram)
 
+# Datasets
+- [Raw The Look E-commerce](Raw-The-Look-E-commerce)
+- [Transformed The Look E-commerce](Transformed-The-Look-Ecommerce)
+
 # Repository Objects
 - [Pipeline Abstract Class](Pipeline-Abstract-Class)
