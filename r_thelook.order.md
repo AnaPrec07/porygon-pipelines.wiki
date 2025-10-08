@@ -1,5 +1,3 @@
-## r_thelook.order
-
 **Description:** Order-level data containing lifecycle and customer association.  
 **Primary Key:** `order_id`  
 **Relationships:**  
