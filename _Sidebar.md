@@ -13,7 +13,7 @@
 
 # Data Outputs
 - [r_thelook: Raw The Look E-commerce](r_thelook)
-    - [r_thelook.overview](r_thelook-Overview)
+    - [r_thelook Overview](r_thelook-Overview)
     - [r_thelook ER Diagram](r_thelook-ER-Diagram)
     - [r_thelook Tables](r_thelook-Tables)
         - [r_thelook.distribution_centers](r_thelook-distribution-centers)
