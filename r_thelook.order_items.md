@@ -1,5 +1,3 @@
-## r_thelook.order_items
-
 **Description:** Individual items per order.  
 **Primary Key:** `order_item_id`  
 **Relationships:**  
